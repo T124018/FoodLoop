@@ -10,8 +10,11 @@ Git、PHP、Composer、MySQL
 
 ### 最初の1回だけ
 
-```
+
 1. アプリをコピーする
+   
+```
+
 git clone https://github.com/T124018/FoodLoop.git
 cd FoodLoop
 ```
