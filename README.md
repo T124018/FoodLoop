@@ -62,7 +62,7 @@ git pull
 php artisan serve
 ```
 
-ブラウザで http://127.0.0.1:8000 を開く。止めるときは `Ctrl + C`。
+ブラウザで http://127.0.0.1:8000 を開く。
 
 ## 変更をGitHubに送る方法
 
