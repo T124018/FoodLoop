@@ -12,7 +12,7 @@ Git、PHP、Composer、MySQL
 
 
 1. アプリをコピーする
-   
+   Gitのインストールはこちら→　https://git-scm.com/install/windows
 ```
 git clone https://github.com/T124018/FoodLoop.git
 cd FoodLoop
