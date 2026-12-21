@@ -12,10 +12,11 @@ Git、PHP、Composer、MySQL
 
 ### 最初の1回だけ
 
+```
 1. アプリをコピーする
 git clone <リポジトリのURL>
 cd <フォルダ名>
-
+```
 
 2. 準備する
 
