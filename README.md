@@ -79,7 +79,7 @@ git switch -c feature/〇〇
 ```
 git status
 git add .
-git commit -m "変更内容の説明を書ければ"
+git commit -m "変更内容の説明書けたら"
 git push -u origin feature/〇〇
 ```
 
