@@ -85,7 +85,7 @@ git push -u origin feature/〇〇
 
 4. GitHubで **Compare & pull request** を押して、プルリクエストを作る
 
-5. ほかの人に確認してもらい、`main` にマージする
+5. `main` にマージする
 
 > **注意**
 > - `feature/〇〇` は自分の作業名に変える（例：`feature/food-show`）
