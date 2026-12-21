@@ -104,5 +104,3 @@ php artisan migrate
 
 - `main` に直接pushしない
 - 作業ごとに `feature/〇〇` ブランチを作る
-- ほかの人が確認してからマージする
-- `.env` やパスワードはpushしない
