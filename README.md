@@ -59,9 +59,8 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-パスワードを設定している人は、自分のパスワードを書く。
 
-7. 表を作る
+7. データベースの中に表を作る
 
 ```
 php artisan migrate
