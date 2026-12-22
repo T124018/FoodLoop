@@ -137,7 +137,7 @@ php artisan migrate
 | `quantity` | 数量 | 1 |
 | `expiry_date` | 期限 | 2026-12-25 |
 | `expiry_type` | 期限の種類 | `best_before`（賞味期限） / `use_by` (消費期限) |
-| `status` | 状態 | `in_stock` / `consumed` / `discarded` |
+| `status` | 状態 | `in_stock`(在庫あり) / `consumed`(消費済み) / `discarded`(破棄済み) |
 
 画面では `{{ $food->name }}` のように書く。
 
