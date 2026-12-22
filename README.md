@@ -177,13 +177,6 @@ php artisan migrate
 
 フォームには、必ず `@csrf` を入れる。
 
-### 画面に表示するメッセージ
-
-| 内容 | 書き方 |
-|---|---|
-| 完了メッセージ | `session('success')` |
-| 入力エラー | `$errors`（`$errors->any()` で有無を確認） |
-| 入力の復元 | `old('name')` など |
 
 
 
