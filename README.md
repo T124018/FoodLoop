@@ -66,24 +66,12 @@ DB_PASSWORD=
 php artisan migrate
 ```
 
-### 毎回やること
-
-1. XAMPPでMySQLをStartする
-2. 最新のファイルを自分の環境にダウンロード
-3. 動かす
-
+### 実行
 ```
 php artisan serve
 ```
 
 ブラウザで http://127.0.0.1:8000 を開く。止めるときは `Ctrl + C`。
-
-他の人が部品や表を追加したときは、次も実行する。
-
-```
-composer install
-php artisan migrate
-```
 
 ## ファイルのアップロード方法
 
@@ -95,6 +83,22 @@ php artisan migrate
 - **下の緑のボタン`Commit chages` ** を押したらアップロード完了
 - アップロードしたら、チャットで報告する
 
+他の人が部品や表を追加したときは、次も実行する。
+
+```
+composer install
+php artisan migrate
+```
+
+### 毎回やること
+
+1. XAMPPでMySQLをStartする
+2. 最新のファイルを自分の環境にダウンロード
+3. 動かす
+
+```
+php artisan serve
+```
 ## ファイルの置き場所
 
 | ファイル | 置く場所 |
