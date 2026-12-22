@@ -48,7 +48,7 @@ exit
 
 （phpMyAdminの画面から `foodloop` を作ってもよい）
 
-6. `.env` を開いて接続情報を書く（行の先頭の `#` は消す）
+6. `.env` ファイルを開いて接続情報を書く（行の先頭の `#` は消す）
 
 ```
 DB_CONNECTION=mysql
