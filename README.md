@@ -13,7 +13,7 @@ Laravel / MySQL
 
 ## 動かし方（Windows）
 
-### 最初の1回だけ
+### 最初の1回だけ（2回目からはやらない）
 
 1. GitHubの緑色の **`<> Code`** → **Download ZIP** でダウンロードし、展開する
 
