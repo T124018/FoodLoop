@@ -135,6 +135,7 @@ php artisan migrate
 |---|---|---|
 | `name` | 食品名 | 牛乳 |
 | `quantity` | 数量 | 1 |
+| `quantity  | 単位 | 個 |
 | `expiry_date` | 期限 | 2026-12-25 |
 | `expiry_type` | 期限の種類 | `best_before`（賞味期限） / `use_by` (消費期限) |
 | `status` | 状態 | `in_stock`(在庫あり) / `consumed`(消費済み) / `discarded`(破棄済み) |
