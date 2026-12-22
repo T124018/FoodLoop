@@ -77,7 +77,7 @@ php artisan serve
 - **ファイルは、パソコンと同じフォルダの場所にアップロード**する
 - ファイルを置きたいフォルダまでをクリックして移動してから、Add file → Upload files で直接ファイルをドロップ
 - **`.env`、`vendor` はアップロードしない**
-- Commit message に、そのファイルについて書きたかったら書く
+- Commit message に、そのファイルについて書けれたら書く。書かなくてもOK
 - **下の緑のボタン`Commit chages` ** を押したらアップロード完了
 - アップロードしたら、discordのアップロード報告に、アップロードしたファイルのパスを報告。　\\例：app/Http/Controllers/Controller.php
       ファイルのパスは、Copy pathでコピーできます。
