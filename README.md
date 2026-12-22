@@ -82,7 +82,7 @@ php artisan serve
 - Commit message に、何をしたかを書きたかったら書く
 - **下の緑のボタン`Commit chages` ** を押したらアップロード完了
 - アップロードしたら、discordのアップロード報告に、アップロードしたファイルのパスを報告。　\\例：app/Http/Controllers/Controller.php
-  ファイルのパスは、Copy pathでコピーできます。
+      ファイルのパスは、Copy pathでコピーできます。
 
 ### 他の人が部品や表を追加したときは、次も実行する。
 
