@@ -116,7 +116,76 @@ php artisan migrate
 - [ ] 編集・削除
 - [ ] 消費済み・廃棄済みへの変更
 
+## 名前の決まり（画面とサーバー処理で共通）
 
+この名前がずれると動かなくなるので、変更するときは必ずチャットで連絡する。
+
+### 画面に渡される変数
+
+| 画面ファイル | 渡される変数 | 中身 |
+|---|---|---|
+| `foods/index.blade.php` | `$foods` | 在庫ありの食品の一覧（期限が近い順） |
+| `foods/show.blade.php` | `$food` | 食品1件 |
+| `foods/edit.blade.php` | `$food` | 編集する食品1件 |
+| `foods/create.blade.php` | なし | 登録画面 |
+
+### 食品（`$food`）の項目名
+
+| 項目名 | 意味 | 値の例 |
+|---|---|---|
+| `name` | 食品名 | 牛乳 |
+| `quantity` | 数量 | 1 |
+| `unit` | 単位（空でもよい） | 本 |
+| `expiry_date` | 期限（空でもよい） | 2026-12-25 |
+| `expiry_type` | 期限の種類 | `best_before` / `use_by` |
+| `status` | 状態 | `in_stock` / `consumed` / `discarded` |
+
+画面では `{{ $food->name }}` のように書く。
+
+### 選択肢の値と表示
+
+| 項目 | 値（送る） | 表示 |
+|---|---|---|
+| `expiry_type` | `best_before` | 賞味期限 |
+| `expiry_type` | `use_by` | 消費期限 |
+| `status` | `in_stock` | 在庫あり |
+| `status` | `consumed` | 消費済み |
+| `status` | `discarded` | 廃棄済み |
+
+### フォームの項目名
+
+登録・編集のフォームでは、入力欄の `name` を次のようにする。
+
+| 入力欄 | `name` の値 |
+|---|---|
+| 食品名 | `name` |
+| 数量 | `quantity` |
+| 単位 | `unit` |
+| 期限 | `expiry_date` |
+| 期限の種類 | `expiry_type` |
+
+### URLの名前とフォームの送り方
+
+| 操作 | 書き方 | 送り方 |
+|---|---|---|
+| 一覧へのリンク | `route('foods.index')` | GET |
+| 登録画面へのリンク | `route('foods.create')` | GET |
+| 登録する | `route('foods.store')` | `POST` |
+| 詳細へのリンク | `route('foods.show', $food)` | GET |
+| 編集画面へのリンク | `route('foods.edit', $food)` | GET |
+| 更新する | `route('foods.update', $food)` | `@method('PUT')` |
+| 削除する | `route('foods.destroy', $food)` | `@method('DELETE')` |
+| 状態を変える | `route('foods.status', $food)` | `@method('PATCH')`、`status` を送る |
+
+フォームには、必ず `@csrf` を入れる。
+
+### 画面に表示するメッセージ
+
+| 内容 | 書き方 |
+|---|---|
+| 完了メッセージ | `session('success')` |
+| 入力エラー | `$errors`（`$errors->any()` で有無を確認） |
+| 入力の復元 | `old('name')` など |
 
 
 
